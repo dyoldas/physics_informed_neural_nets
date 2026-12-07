@@ -7,7 +7,7 @@ A computational investigation of physics-informed neural networks (PINNs) in PyT
 
 Developed as part of **MA 561: Applied Mathematics, Boston University (Fall 2026)**.
 
-**Technical report:** [Physics-Informed Neural Networks: Forward and Inverse Problems, Optimization Pathologies, and Quantum Dynamics](MA561_PINN_Case_Study.pdf) — Aliza Monaldo and Deniz Yoldas, December 2026.
+**Technical report:** [Physics-Informed Neural Networks: Forward and Inverse Problems, Optimization Pathologies, and Quantum Dynamics](PINN_Case_Study.pdf) — Aliza Monaldo and Deniz Yoldas, December 2026.
 
 ## Mathematical Framework
 
