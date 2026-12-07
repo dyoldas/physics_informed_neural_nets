@@ -60,7 +60,7 @@ The PINN captures the decay of high-frequency modes, while the classical solver 
 Infer the unknown diffusion coefficient jointly with the solution from 1,000 noisy, numerically generated observations. A data-fitting term is added to the objective, and diffusivity is parameterized as $D=e^\alpha$ to enforce positivity:
 
 $$
-(\theta^{*},\alpha^{*})=\arg\min_{\theta,\alpha}\left[\mathcal{L}_{\mathrm{PDE}}+\mathcal{L}_{\mathrm{IC}}+\mathcal{L}_{\mathrm{BC}}+\mathcal{L}_{\mathrm{data}}\right].
+(\theta^{\star},\alpha^{\star})=\arg\min_{\theta,\alpha}\left[\mathcal{L}_{\mathrm{PDE}}+\mathcal{L}_{\mathrm{IC}}+\mathcal{L}_{\mathrm{BC}}+\mathcal{L}_{\mathrm{data}}\right].
 $$
 
 ![Convergence of the learned diffusion coefficient](figures/inverse_diffusion.png)
